@@ -1,58 +1,88 @@
-Read this in [Portuguese 🇧🇷](./README.pt-br.md)
+Read in [Portuguese 🇧🇷](./README.pt-br.md)
 
-# LEANDRO AUGUSTO RAMOS DE LIMA
-**Senior Full Stack Developer | Network & Infrastructure Engineer | DevOps Specialist**
+# Leandro Augusto Ramos de Lima
 
-📍 [Mogi das Cruzes, SP - Brazil](https://maps.app.goo.gl/QTSP1qzJQjQex1JU6) | 📞 [+55 11 94730-6322](https://wa.me/5511947306322)
+**Senior Full Stack Developer · Network & Infrastructure Specialist**
+Laravel · Vue · Inertia · DevOps · Mission-critical systems
 
-✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp; | &nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro) &nbsp; | &nbsp; 🐙 [GitHub](https://github.com/ramosbiro)
+📍 Mogi das Cruzes, SP — Brazil &nbsp;|&nbsp; ✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp;|&nbsp; 📞 [+55 11 94730-6322](https://wa.me/5511947306322) &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro)
 
----
+📄 Resume (PDF): [English](./Resume-Leandro-Ramos-FullStack-2026-EN-US.pdf) · [Português](./Curriculo-Leandro-Ramos-FullStack-2026-PT-BR.pdf)
 
-### 🚀 PROFESSIONAL PROFILE
-IT Expert in the hardware, software, systems, and networking industry with **over 20 years of technical experience**, including **13 years dedicated to mission-critical environments** within the São Paulo State Military Police. High-impact hybrid profile, combining **Full Stack Development (Laravel/Vue)** with **Network & Infrastructure Engineering**. Specialist in the end-to-end project lifecycle: from topology design to physical and logical implementation. Linux Power User (**NixOS/Gentoo/Arch**) focused on **offensive security**, **Docker** automation, and extreme system performance tuning.
-
----
-
-### 💻 TECHNICAL SNAPSHOT (CORE SKILLS)
-
-* **Core Languages:** PHP (Expert 8.x), JavaScript (ES6+), TypeScript, SQL, Python, Dart, HTML5/CSS3.
-* **Frameworks & Libs:** Laravel (VILT/TALL Stack), Vue.js, Inertia.js, Livewire, Tailwind CSS, Angular, Flutter, Alpine.js.
-* **Network & Infra:** Network Design & Deployment, Advanced Routing, Firewalls, VPN, Perimeter Security, and Structured Cabling.
-* **DevOps & Server:** Docker, Docker Compose, WSL2, Bash/Shell Scripting, Git/GitHub, Vite, Composer, Nginx, Apache, Windows Server (AD/GPO/IIS).
-* **Linux Expert:** +20 Distributions (NixOS, Arch, Gentoo, Debian, RHEL, Kali, Bazzite, Nobara), Hardening, and Kernel Optimization.
-* **Databases:** SQL Server, MySQL, MariaDB, PostgreSQL, Data Modeling, and Query Optimization.
+| **14 years** | **120+ modules** | **217 countries** | **4 degrees** |
+|:---:|:---:|:---:|:---:|
+| building mission-critical systems at PMESP | in the government management platform | with offline maps and routing in Vrumbi | technology + 3 teaching degrees |
 
 ---
 
-### 💼 PROFESSIONAL EXPERIENCE
+### 🚀 Professional profile
 
-#### **São Paulo State Military Police (PMESP)**
-*Senior Developer, Systems Analyst, Network & Infrastructure* | **2012 – Present**
+Software development and infrastructure specialist with 20+ years in technology — 14 of them at the São Paulo State Military Police (PMESP) as a full stack developer of internal mission-critical systems that support the administrative and operational management of policing across the State.
 
-* **Full Stack Development:** Engineering robust platforms using **Laravel, Vue.js, and Inertia.js**, focused on digitizing and optimizing complex corporate operational workflows.
-* **Server Administration & DevOps:** Managing hybrid environments (Windows/Linux), Directory Services (AD), FileServers, WebServers (Apache/Nginx), and automating deployments via **Docker**.
-* **End-to-End Network Engineering:** Planning, designing, and executing physical/logical critical network infrastructures, ensuring high availability and security for government systems.
-* **Defensive Security:** Implementing security protocols, traffic monitoring, and vulnerability mitigation in large-scale networks.
-
-#### **Technology, Programming, Robotics & Math Instructor**
-*State Secretariat of Education / Eurodata* | **2008 – Present**
-
-* Technical instruction in Computer Networking, Systems Architecture, Linux Server Administration, and Programming Logic.
-* Teaching Mathematics, Physics, and Robotics for Middle, High School, and Technical levels.
+I work end to end: from business rules to code, from database to server, from network to deploy — as in the 2026 Elections, when I delivered in days the module that replaced the mission-tracking spreadsheets statewide.
 
 ---
 
-### 🎓 ACADEMIC BACKGROUND
-* **B.S. in Systems Analysis and Development** – Univ. Braz Cubas (Graduated 2024).
-* **B.A. in Mathematics** – Univ. Cidade Verde (Graduated 2025).
-* **B.A. in Physics / Biological Sciences** – Univ. Cidade Verde (Ongoing).
-* **IT Technician** – Univ. de Mogi das Cruzes.
+### 💻 Skills
+
+| Area | Technologies |
+|---|---|
+| **Back-end** | PHP 8 · Laravel 13 · Livewire · Inertia.js · Python · Queues (Redis/Horizon) |
+| **Front-end** | Vue 3 · TypeScript · JavaScript · Tailwind CSS · Alpine.js · Angular |
+| **Mobile** | Android (Java) · Wear OS · Capacitor · Flutter/Dart |
+| **Data** | SQL · MySQL · MariaDB · PostgreSQL · SQL Server · Modeling & tuning |
+| **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
+| **Networking** | Design & deployment · Routing · Firewalls · VPN · Structured cabling |
+| **Geo** | MapLibre GL · PMTiles · OpenStreetMap · GIS |
+| **3D** | Cinema 4D · Blender · SolidWorks · 3ds Max · Maya · Fusion 360 · AutoCAD · 3D printing (modeling) |
 
 ---
 
-### 🌟 TECHNICAL DIFFERENTIATORS
-* **Network Architect:** Capability to design complex topologies and execute full deployment (from hardware to protocol).
-* **Performance Specialist:** OS hardening and optimization for **High-Performance Workstations** and **Gaming environments** (Enthusiast Level).
-* **Linux Specialist:** Deep mastery of advanced distributions (**NixOS, Gentoo, Arch**).
-* **Hardware & IoT:** Expertise in electronics, RC modeling (Auto/Aero), hardware/software integration, and integrated circuit design.
+### 💼 Professional experience
+
+#### São Paulo State Military Police (PMESP)
+*Senior Full Stack Developer · Network & Infrastructure Specialist* — **Nov 2012 – present**
+
+- **Modular government management platform (internal project).** Public-sector ERP with 120+ modules and 200+ screens, with access control by role, unit and hierarchy. Administrative: personnel, duty rosters, vacation planning, call plans, document protocol, scheduling and official bulletins. Operational: planning, operations and major events (Elections, Summer Operation), results, force maps and BI dashboards. *Stack: Laravel 13, PHP 8.5, Inertia, Vue 3, MariaDB, Redis, Docker and CI/CD with GitHub Actions.*
+- **2026 Elections (runoff).** Mission-tracking module that replaced spreadsheets statewide: hierarchical workflow by command level, date and stage rules, auditable history and a real-time dashboard. Delivered in days, on the eve of the operation.
+- **Institutional and services intranet portal (internal project).** Custom CMS with editable pages, versioning, auditing and a restorable recycle bin; operational map with official data layers; integration with public safety datasets; automated backups and alert monitoring.
+- **Infrastructure, networking and security.** Physical and logical design and deployment of high-availability networks; Linux and Windows servers, Active Directory and file shares; defensive cybersecurity: hardening, monitoring and vulnerability mitigation.
+
+---
+
+### 🧩 Projects
+
+- **Vrumbi — GPS that works offline** *(personal project · Oct 2026 – present)*. Android and Wear OS app with offline vector maps for 217 countries and on-device routing (BRouter), 3D navigation (MapLibre GL) with voice and lane guidance, per-country truck mode, weather from the average of 6 models, serverless backend (Cloudflare Workers + D1), Health Connect, OBD2 and on-device AI. 18 languages and 280+ published releases.
+- **[Colinha Eleitoral](https://github.com/ramosbiro/colinha-eleitoral-android)** *(personal project · Oct 2026)*. Android app for voters to note their candidates in ballot order, offline and with no data collection (Capacitor).
+- **[lab-dev](https://github.com/ramosbiro/lab-dev)** *(personal project)*. Immutable infrastructure lab with WSL2, Docker and DevOps practices.
+
+---
+
+### 🎓 Education
+
+- **Technologist Degree in Systems Analysis and Development** — Braz Cubas University Center · 2023 – 2024
+- **Teaching Degree (Licentiate) in Mathematics** — Cidade Verde University Center (UniCV) · 2025 – 2026
+- **Teaching Degree (Licentiate) in Physics** — Cidade Verde University Center (UniCV) · 2025 – 2026
+- **Teaching Degree (Licentiate) in Biological Sciences** — Cidade Verde University Center (UniCV) · 2025 – 2026
+- **IT Technician (vocational technical degree)** — UMCTEC Technical School, University of Mogi das Cruzes · 2008
+
+### 👨‍🏫 Teaching
+
+- **Technology Instructor — Eurodata** (Jan 2008 – 2013). Basic, advanced and technical courses: hardware, software and operating systems, networking, programming logic, web projects and databases, 3D modeling and animation.
+- **Approved in public examination for Mathematics Teacher — São Paulo State Department of Education.** Competitive exam and credentials review, middle and high school (homologated Jul 2024).
+
+### 🌟 Technical differentiators
+
+- **Network designer:** complex topologies and full deployment, from hardware to protocol.
+- **Linux specialist:** 20+ distributions (NixOS, Gentoo, Arch, Debian, RHEL), hardening and kernel tuning.
+- **Performance:** system optimization for high-performance workstations.
+- **3D modeling & animation:** objects, meshes, collisions and animation; parts for 3D printing and robotics prototyping.
+- **Hardware & IoT:** electronics, RC models (auto/aero), hardware/software integration and electronic circuits.
+
+### 📜 Certifications and courses
+
+Power BI Complete, WordPress, Elementor and Entrepreneurship and Business Administration (Udemy) · SP Sem Papel — paperless government (Prodesp) · Administration (Microlins) · Fire Brigade (PMESP)
+
+### 🌐 Languages
+
+Portuguese — native · English — technical (reading and documentation)

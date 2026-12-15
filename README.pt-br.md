@@ -1,60 +1,88 @@
-Leia isto em [Inglês 🇺🇸](./README.md)
+Leia em [Inglês 🇺🇸](./README.md)
 
-# LEANDRO AUGUSTO RAMOS DE LIMA
-**Sênior Full Stack Developer | Network & Infrastructure Engineer | DevOps Specialist**
+# Leandro Augusto Ramos de Lima
 
-📍 [Mogi das Cruzes, SP - Brazil](https://maps.app.goo.gl/QTSP1qzJQjQex1JU6) | 📞 [+55 11 94730-6322](https://wa.me/5511947306322)
+**Desenvolvedor Full Stack Sênior · Especialista em Infraestrutura e Redes**
+Laravel · Vue · Inertia · DevOps · Sistemas de missão crítica
 
-✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp; | &nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro) &nbsp; | &nbsp; 🐙 [GitHub](https://github.com/ramosbiro)
+📍 Mogi das Cruzes, SP — Brasil &nbsp;|&nbsp; ✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp;|&nbsp; 📞 [+55 11 94730-6322](https://wa.me/5511947306322) &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro)
 
----
+📄 Currículo em PDF: [Português](./Curriculo-Leandro-Ramos-FullStack-2026-PT-BR.pdf) · [English](./Resume-Leandro-Ramos-FullStack-2026-EN-US.pdf)
 
-### 🚀 PERFIL PROFISSIONAL
-Especialista em TI atuando no setor de hardware, software, sistemas e redes com **mais de 20 anos de experiência técnica**, sendo os últimos **13 anos dedicados a missões críticas** na Polícia Militar do Estado de São Paulo. Perfil híbrido de alto impacto, unindo **Desenvolvimento Full Stack (Laravel/Vue)** à **Engenharia de Redes e Infraestrutura**. Especialista no ciclo completo de projetos: do desenho da topologia à implantação física e lógica. Power User de Linux (**NixOS/Gentoo/Arch**) focado em **segurança ofensiva**, automação com **Docker** e otimização extrema de performance de sistemas.
-
----
-
-### 💻 SNAPSHOT TÉCNICO (CORE SKILLS)
-
-* **Core Languages:** PHP (Expert 8.x), JavaScript (ES6+), TypeScript, SQL, Python, Dart, HTML5/CSS3.
-* **Frameworks & Libs:** Laravel (VILT/TALL Stack), Vue.js, Inertia.js, Livewire, Tailwind CSS, Angular, Flutter, Alpine.js.
-* **Redes & Infra:** Projetos e Implantação de Redes, Roteamento Avançado, Firewalls, VPN, Segurança de Perímetro e Cabeamento Estruturado.
-* **DevOps & Server:** Docker, Docker Compose, WSL2, Bash/Shell Scripting, Git/GitHub, Vite, Composer, Nginx, Apache, Windows Server (AD/GPO/IIS).
-* **Linux Expert:** +20 Distros (NixOS, Arch, Gentoo, Debian, RHEL, Kali, Bazzite, Nobara), Hardening e Otimização de Kernel.
-* **Databases:** SQL Server, MySQL, MariaDB, PostgreSQL, Modelagem e Otimização de Queries.
+| **14 anos** | **120+ módulos** | **217 países** | **4 graduações** |
+|:---:|:---:|:---:|:---:|
+| em sistemas de missão crítica na PMESP | na plataforma governamental de gestão | com mapas e rotas offline no Vrumbi | tecnologia + 3 licenciaturas |
 
 ---
 
-### 💼 EXPERIÊNCIA PROFISSIONAL
+### 🚀 Perfil profissional
 
-#### **Polícia Militar do Estado de São Paulo**
-*Desenvolvedor Sênior, Analista de Sistemas, Redes e Infra* | **2012 – Atual**
+Especialista em desenvolvimento de software e infraestrutura com mais de 20 anos em tecnologia — 14 deles na Polícia Militar do Estado de São Paulo, como desenvolvedor full stack de sistemas internos de missão crítica que sustentam a gestão administrativa e operacional do policiamento em todo o Estado.
 
-* **Desenvolvimento Full Stack:** Engenharia de plataformas robustas utilizando **Laravel, Vue.js e Inertia.js**, focadas na digitalização e otimização de fluxos operacionais complexos corporativos.
-* **Administração de Servidores & DevOps:** Gestão de ambientes híbridos (Windows/Linux), serviços de diretório (AD), FileServers, WebServers (Apache/Nginx), automação de deploys via **Docker** e integração profunda com **WSL2** para padronização de desenvolvimento.
-* **Engenharia e Implantação de Redes End-to-End:** Planejamento, projeto e execução física/lógica de infraestruturas de rede críticas, garantindo alta disponibilidade e segurança para sistemas governamentais.
-* **Segurança Defensiva:** Implementação de protocolos de segurança, monitoramento de tráfego e mitigação de vulnerabilidades em redes de larga escala.
-
-#### **Docente de Tecnologia, Programação, Robótica e Matemática**
-*Secretaria da Educação do Estado de SP / Eurodata* | **2008 – Atual**
-
-* Instrução técnica em Redes de Computadores, Arquitetura de Sistemas, Administração de Servidores Linux e Lógica de Programação.
-* Docência em Matemática, Física e Robótica para níveis Fundamental, Médio e Técnico.
+Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao servidor, da rede ao deploy — como nas Eleições 2026, quando entreguei em dias o módulo que substituiu as planilhas de controle das missões em todo o Estado.
 
 ---
 
-### 🎓 FORMAÇÃO ACADÊMICA
+### 💻 Competências
 
-* **Análise e Desenvolvimento de Sistemas** – Univ. Braz Cubas (Concluído 2024).
-* **Licenciatura em Matemática** – Univ. Cidade Verde (Concluído 2025).
-* **Licenciatura em Física / Ciências Biológicas** – Univ. Cidade Verde (Cursando).
-* **Técnico em Informática** – Univ. de Mogi das Cruzes.
+| Área | Tecnologias |
+|---|---|
+| **Back-end** | PHP 8 · Laravel 13 · Livewire · Inertia.js · Python · Filas (Redis/Horizon) |
+| **Front-end** | Vue 3 · TypeScript · JavaScript · Tailwind CSS · Alpine.js · Angular |
+| **Mobile** | Android (Java) · Wear OS · Capacitor · Flutter/Dart |
+| **Dados** | SQL · MySQL · MariaDB · PostgreSQL · SQL Server · Modelagem e otimização |
+| **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
+| **Redes** | Projeto e implantação · Roteamento · Firewalls · VPN · Cabeamento estruturado |
+| **Geo** | MapLibre GL · PMTiles · OpenStreetMap · Geoprocessamento |
+| **3D** | Cinema 4D · Blender · SolidWorks · 3ds Max · Maya · Fusion 360 · AutoCAD · Modelagem para impressão 3D |
 
 ---
 
-### 🌟 DIFERENCIAIS TÉCNICOS
+### 💼 Experiência profissional
 
-* **Projetista de Redes:** Capacidade de desenhar topologias complexas e executar a implantação completa (do hardware ao protocolo).
-* **Especialista em Performance:** Hardening e otimização de sistemas operacionais para **Workstations de alta performance** e ambientes **Gaming (Enthusiast Level)**.
-* **Especialista Linux:** Domínio profundo em distribuições de alto nível (**NixOS, Gentoo, Arch**).
-* **Hardware & IoT:** Conhecimento em eletrônica, auto e aeromodelismo, integração hardware/software e construção de circuitos integrados.
+#### Polícia Militar do Estado de São Paulo
+*Desenvolvedor Full Stack Sênior · Especialista em Infraestrutura e Redes* — **nov. 2012 – atual**
+
+- **Plataforma governamental modular de gestão (projeto interno).** ERP de gestão pública com mais de 120 módulos e mais de 200 telas, com controle de acesso por perfil, unidade e hierarquia. Administrativo: pessoal, escalas de serviço, férias, plano de chamada, protocolo, agenda e publicações oficiais. Operacional: planejamento, operações e grandes eventos (Eleições, Operação Verão), resultados, mapas de efetivo e painéis de BI. *Stack: Laravel 13, PHP 8.5, Inertia, Vue 3, MariaDB, Redis, Docker e CI/CD com GitHub Actions.*
+- **Eleições 2026 (2º turno).** Módulo de acompanhamento das missões que substituiu as planilhas em todo o Estado: fluxo hierárquico por nível de comando, regras por data e etapa, histórico auditável e painel em tempo real. Entregue em dias, na véspera da operação.
+- **Portal institucional e de serviços da intranet (projeto interno).** CMS próprio com páginas editáveis, versionamento, auditoria e lixeira com restauração; mapa operacional com camadas de dados oficiais; integração com bases públicas de segurança; backups automáticos e monitoramento com alertas.
+- **Infraestrutura, redes e segurança.** Projeto e execução física e lógica de redes de alta disponibilidade; servidores Linux e Windows, Active Directory e pastas de rede; cibersegurança defensiva: hardening, monitoramento e mitigação de vulnerabilidades.
+
+---
+
+### 🧩 Projetos
+
+- **Vrumbi — GPS que funciona sem internet** *(projeto pessoal · out. 2026 – atual)*. App Android e Wear OS com mapas vetoriais offline de 217 países e rotas calculadas no próprio aparelho (BRouter), navegação 3D (MapLibre GL) com voz e faixas, modo caminhão por país, clima pela média de 6 modelos, backend serverless (Cloudflare Workers + D1), Health Connect, OBD2 e IA no aparelho. 18 idiomas e mais de 280 versões publicadas.
+- **[Colinha Eleitoral](https://github.com/ramosbiro/colinha-eleitoral-android)** *(projeto pessoal · out. 2026)*. App Android para o eleitor anotar os números na ordem da urna, offline e sem coleta de dados (Capacitor).
+- **[lab-dev](https://github.com/ramosbiro/lab-dev)** *(projeto pessoal)*. Laboratório de infraestrutura imutável com WSL2, Docker e práticas de DevOps.
+
+---
+
+### 🎓 Formação acadêmica
+
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — Centro Universitário Braz Cubas · 2023 – 2024
+- **Licenciatura em Matemática** — Centro Universitário Cidade Verde (UniCV) · 2025 – 2026
+- **Licenciatura em Física** — Centro Universitário Cidade Verde (UniCV) · 2025 – 2026
+- **Licenciatura em Ciências Biológicas** — Centro Universitário Cidade Verde (UniCV) · 2025 – 2026
+- **Técnico em Informática** — Colégio UMCTEC, Universidade de Mogi das Cruzes · 2008
+
+### 👨‍🏫 Docência
+
+- **Professor de Tecnologia — Eurodata** (jan. 2008 – 2013). Cursos básicos, avançados e técnicos: hardware, software e sistemas operacionais, redes, lógica de programação, projetos web e banco de dados, modelagem e animação 3D.
+- **Aprovado em concurso público para Professor de Matemática — Secretaria da Educação do Estado de São Paulo.** Concurso de provas e títulos, Ensino Fundamental e Médio (Edital SE nº 01/2023, homologado em jul. 2024).
+
+### 🌟 Diferenciais técnicos
+
+- **Projetista de redes:** desenho de topologias complexas e implantação completa, do hardware ao protocolo.
+- **Especialista Linux:** mais de 20 distribuições (NixOS, Gentoo, Arch, Debian, RHEL), hardening e otimização de kernel.
+- **Performance:** otimização de sistemas para estações de trabalho de alto desempenho.
+- **Modelagem e animação 3D:** objetos, malhas, colisões e animações; peças para impressão 3D e prototipagem em robótica.
+- **Hardware e IoT:** eletrônica, auto e aeromodelismo, integração hardware/software e circuitos eletrônicos.
+
+### 📜 Certificações e cursos
+
+Power BI Completo, WordPress, Elementor e Empreendedorismo e Administração Empresarial (Udemy) · SP Sem Papel (Prodesp) · Administração (Microlins) · Brigadista de Incêndio (PMESP)
+
+### 🌐 Idiomas
+
+Português — nativo · Inglês — técnico (leitura e documentação)
