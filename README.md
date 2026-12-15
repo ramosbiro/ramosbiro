@@ -29,7 +29,7 @@ I work end to end: from business rules to code, from database to server, from ne
 |---|---|
 | **Back-end** | PHP 8 · Laravel 13 · Livewire · Inertia.js · Python · Queues (Redis/Horizon) |
 | **Front-end** | Vue 3 · TypeScript · JavaScript · Tailwind CSS · Alpine.js · Angular |
-| **Mobile** | Android (Java) · Wear OS · Capacitor · Flutter/Dart |
+| **Mobile** | Android (Kotlin, Java) · Jetpack Compose · Wear OS · Capacitor · Flutter/Dart |
 | **Data** | SQL · MySQL · MariaDB · PostgreSQL · SQL Server · Modeling & tuning |
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Networking** | Design & deployment · Routing · Firewalls · VPN · Structured cabling |
@@ -52,7 +52,8 @@ I work end to end: from business rules to code, from database to server, from ne
 
 ### 🧩 Projects
 
-- **Vrumbi — GPS that works offline** *(personal project · Oct 2026 – present)*. Android and Wear OS app with offline vector maps for 217 countries and on-device routing (BRouter), 3D navigation (MapLibre GL) with voice and lane guidance, per-country truck mode, weather from the average of 6 models, serverless backend (Cloudflare Workers + D1), Health Connect, OBD2 and on-device AI. 18 languages and 280+ published releases.
+- **[Vrumbi](https://github.com/ramosbiro/vrumbi) — GPS that works offline** *(personal project · Oct 2026 – present)*. Android and Wear OS app with offline vector maps for 217 countries and on-device routing (BRouter), 3D navigation (MapLibre GL) with voice and lane guidance, per-country truck mode, weather from the average of 6 models, serverless backend (Cloudflare Workers + D1), Health Connect, OBD2 and on-device AI. 18 languages and 280+ published releases.
+- **[Wakedrim](https://github.com/ramosbiro/wakedrim) — alarm clock for Android** *(personal project · Dec 2026 – present, beta)*. Native app in Kotlin Multiplatform and Compose: alarm groups with a widget, 26 sounds synthesized by code, custom themes, Google account backup and automatic updates. Rings after a restart, before unlock. [⬇️ Download](https://github.com/ramosbiro/wakedrim/releases/latest)
 - **[Colinha Eleitoral](https://github.com/ramosbiro/colinha-eleitoral-android)** *(personal project · Oct 2026)*. Android app for voters to note their candidates in ballot order, offline and with no data collection (Capacitor).
 - **[lab-dev](https://github.com/ramosbiro/lab-dev)** *(personal project)*. Immutable infrastructure lab with WSL2, Docker and DevOps practices.
 

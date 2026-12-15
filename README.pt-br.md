@@ -29,7 +29,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 |---|---|
 | **Back-end** | PHP 8 · Laravel 13 · Livewire · Inertia.js · Python · Filas (Redis/Horizon) |
 | **Front-end** | Vue 3 · TypeScript · JavaScript · Tailwind CSS · Alpine.js · Angular |
-| **Mobile** | Android (Java) · Wear OS · Capacitor · Flutter/Dart |
+| **Mobile** | Android (Kotlin, Java) · Jetpack Compose · Wear OS · Capacitor · Flutter/Dart |
 | **Dados** | SQL · MySQL · MariaDB · PostgreSQL · SQL Server · Modelagem e otimização |
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Redes** | Projeto e implantação · Roteamento · Firewalls · VPN · Cabeamento estruturado |
@@ -52,7 +52,8 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 
 ### 🧩 Projetos
 
-- **Vrumbi — GPS que funciona sem internet** *(projeto pessoal · out. 2026 – atual)*. App Android e Wear OS com mapas vetoriais offline de 217 países e rotas calculadas no próprio aparelho (BRouter), navegação 3D (MapLibre GL) com voz e faixas, modo caminhão por país, clima pela média de 6 modelos, backend serverless (Cloudflare Workers + D1), Health Connect, OBD2 e IA no aparelho. 18 idiomas e mais de 280 versões publicadas.
+- **[Vrumbi](https://github.com/ramosbiro/vrumbi) — GPS que funciona sem internet** *(projeto pessoal · out. 2026 – atual)*. App Android e Wear OS com mapas vetoriais offline de 217 países e rotas calculadas no próprio aparelho (BRouter), navegação 3D (MapLibre GL) com voz e faixas, modo caminhão por país, clima pela média de 6 modelos, backend serverless (Cloudflare Workers + D1), Health Connect, OBD2 e IA no aparelho. 18 idiomas e mais de 280 versões publicadas.
+- **[Wakedrim](https://github.com/ramosbiro/wakedrim) — despertador para Android** *(projeto pessoal · dez. 2026 – atual, beta)*. App nativo em Kotlin Multiplatform e Compose: grupos de alarmes com widget, 26 sons sintetizados por código, temas livres, backup na conta Google e atualização automática. Toca após reiniciar, antes do desbloqueio. [⬇️ Baixar](https://github.com/ramosbiro/wakedrim/releases/latest)
 - **[Colinha Eleitoral](https://github.com/ramosbiro/colinha-eleitoral-android)** *(projeto pessoal · out. 2026)*. App Android para o eleitor anotar os números na ordem da urna, offline e sem coleta de dados (Capacitor).
 - **[lab-dev](https://github.com/ramosbiro/lab-dev)** *(projeto pessoal)*. Laboratório de infraestrutura imutável com WSL2, Docker e práticas de DevOps.
 
