@@ -34,7 +34,7 @@ I work end to end: from business rules to code, from database to server, from ne
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Networking** | Design & deployment · Routing · Firewalls · VPN · Structured cabling |
 | **Geo** | MapLibre GL · PMTiles · OpenStreetMap · GIS |
-| **3D** | Cinema 4D · Blender · SolidWorks · 3ds Max · Maya · Fusion 360 · AutoCAD · 3D printing (modeling) |
+| **3D** | Autodesk Inventor · SolidWorks · Fusion 360 · AutoCAD · Cinema 4D · Blender · 3ds Max · Maya · Mechanism simulation · 3D printing (modeling) |
 
 ---
 
@@ -68,7 +68,7 @@ I work end to end: from business rules to code, from database to server, from ne
 
 ### 👨‍🏫 Teaching
 
-- **Technology Instructor — Eurodata** (Jan 2008 – 2013). Basic, advanced and technical courses: hardware, software and operating systems, networking, programming logic, web projects and databases, 3D modeling and animation.
+- **Technology Instructor — Eurodata** (Jan 2008 – 2013). Basic, advanced and technical courses: hardware, software and operating systems, networking, programming logic, web projects and databases, 3D modeling and animation; virtual prototyping and mechanism simulation in Autodesk Inventor (command-driven motion, collision and load analysis), the mechanical design basis of robotics.
 - **Approved in public examination for Mathematics Teacher — São Paulo State Department of Education.** Competitive exam and credentials review, middle and high school (homologated Jul 2024).
 
 ### 🌟 Technical differentiators
@@ -76,7 +76,7 @@ I work end to end: from business rules to code, from database to server, from ne
 - **Network designer:** complex topologies and full deployment, from hardware to protocol.
 - **Linux specialist:** 20+ distributions (NixOS, Gentoo, Arch, Debian, RHEL), hardening and kernel tuning.
 - **Performance:** system optimization for high-performance workstations.
-- **3D modeling & animation:** objects, meshes, collisions and animation; parts for 3D printing and robotics prototyping.
+- **3D modeling, simulation & animation:** objects, meshes and assemblies; motion, collision and load simulation; parts for 3D printing and robotics prototyping.
 - **Hardware & IoT:** electronics, RC models (auto/aero), hardware/software integration and electronic circuits.
 
 ### 📜 Certifications and courses

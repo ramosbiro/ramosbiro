@@ -34,7 +34,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Redes** | Projeto e implantação · Roteamento · Firewalls · VPN · Cabeamento estruturado |
 | **Geo** | MapLibre GL · PMTiles · OpenStreetMap · Geoprocessamento |
-| **3D** | Cinema 4D · Blender · SolidWorks · 3ds Max · Maya · Fusion 360 · AutoCAD · Modelagem para impressão 3D |
+| **3D** | Autodesk Inventor · SolidWorks · Fusion 360 · AutoCAD · Cinema 4D · Blender · 3ds Max · Maya · Simulação de mecanismos · Modelagem para impressão 3D |
 
 ---
 
@@ -68,7 +68,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 
 ### 👨‍🏫 Docência
 
-- **Professor de Tecnologia — Eurodata** (jan. 2008 – 2013). Cursos básicos, avançados e técnicos: hardware, software e sistemas operacionais, redes, lógica de programação, projetos web e banco de dados, modelagem e animação 3D.
+- **Professor de Tecnologia — Eurodata** (jan. 2008 – 2013). Cursos básicos, avançados e técnicos: hardware, software e sistemas operacionais, redes, lógica de programação, projetos web e banco de dados, modelagem e animação 3D; prototipagem virtual e simulação de mecanismos no Autodesk Inventor (movimento por comando, colisão e análise de carga), base do projeto mecânico em robótica.
 - **Aprovado em concurso público para Professor de Matemática — Secretaria da Educação do Estado de São Paulo.** Concurso de provas e títulos, Ensino Fundamental e Médio (Edital SE nº 01/2023, homologado em jul. 2024).
 
 ### 🌟 Diferenciais técnicos
@@ -76,7 +76,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 - **Projetista de redes:** desenho de topologias complexas e implantação completa, do hardware ao protocolo.
 - **Especialista Linux:** mais de 20 distribuições (NixOS, Gentoo, Arch, Debian, RHEL), hardening e otimização de kernel.
 - **Performance:** otimização de sistemas para estações de trabalho de alto desempenho.
-- **Modelagem e animação 3D:** objetos, malhas, colisões e animações; peças para impressão 3D e prototipagem em robótica.
+- **Modelagem, simulação e animação 3D:** objetos, malhas e montagens; simulação de movimento, colisão e carga; peças para impressão 3D e prototipagem em robótica.
 - **Hardware e IoT:** eletrônica, auto e aeromodelismo, integração hardware/software e circuitos eletrônicos.
 
 ### 📜 Certificações e cursos
