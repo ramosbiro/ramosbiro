@@ -68,7 +68,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 
 ### 👨‍🏫 Docência
 
-- **Professor de Tecnologia — Eurodata** (jan. 2008 – 2013). Cursos básicos, avançados e técnicos: hardware, software e sistemas operacionais, redes, lógica de programação, projetos web e banco de dados, modelagem e animação 3D; prototipagem virtual e simulação de mecanismos no Autodesk Inventor (movimento por comando, colisão e análise de carga), base do projeto mecânico em robótica.
+- **Professor de Tecnologia — Eurodata** (jan. 2008 – abr. 2013). Cursos básicos, avançados e técnicos: hardware, software e sistemas operacionais, redes, lógica de programação, projetos web e banco de dados, modelagem e animação 3D; prototipagem virtual e simulação de mecanismos no Autodesk Inventor (movimento por comando, colisão e análise de carga), base do projeto mecânico em robótica.
 - **Aprovado em concurso público para Professor de Matemática — Secretaria da Educação do Estado de São Paulo.** Concurso de provas e títulos, Ensino Fundamental e Médio (Edital SE nº 01/2023, homologado em jul. 2024).
 
 ### 🌟 Diferenciais técnicos

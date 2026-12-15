@@ -68,7 +68,7 @@ I work end to end: from business rules to code, from database to server, from ne
 
 ### 👨‍🏫 Teaching
 
-- **Technology Instructor — Eurodata** (Jan 2008 – 2013). Basic, advanced and technical courses: hardware, software and operating systems, networking, programming logic, web projects and databases, 3D modeling and animation; virtual prototyping and mechanism simulation in Autodesk Inventor (command-driven motion, collision and load analysis), the mechanical design basis of robotics.
+- **Technology Instructor — Eurodata** (Jan 2008 – Apr 2013). Basic, advanced and technical courses: hardware, software and operating systems, networking, programming logic, web projects and databases, 3D modeling and animation; virtual prototyping and mechanism simulation in Autodesk Inventor (command-driven motion, collision and load analysis), the mechanical design basis of robotics.
 - **Approved in public examination for Mathematics Teacher — São Paulo State Department of Education.** Competitive exam and credentials review, middle and high school (homologated Jul 2024).
 
 ### 🌟 Technical differentiators
