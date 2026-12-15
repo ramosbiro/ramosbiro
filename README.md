@@ -77,6 +77,7 @@ I work end to end: from business rules to code, from database to server, from ne
 - **Linux specialist:** 20+ distributions (NixOS, Gentoo, Arch, Debian, RHEL), hardening and kernel tuning.
 - **Performance:** system optimization for high-performance workstations.
 - **3D modeling, simulation & animation:** objects, meshes and assemblies; motion, collision and load simulation; parts for 3D printing and robotics prototyping.
+- **3D interior & architectural visualization:** objects, characters and realistic environments, rendering and camera walkthrough animation.
 - **Hardware & IoT:** electronics, RC models (auto/aero), hardware/software integration and electronic circuits.
 
 ### 📜 Certifications and courses

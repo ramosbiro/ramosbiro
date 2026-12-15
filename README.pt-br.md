@@ -77,6 +77,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 - **Especialista Linux:** mais de 20 distribuições (NixOS, Gentoo, Arch, Debian, RHEL), hardening e otimização de kernel.
 - **Performance:** otimização de sistemas para estações de trabalho de alto desempenho.
 - **Modelagem, simulação e animação 3D:** objetos, malhas e montagens; simulação de movimento, colisão e carga; peças para impressão 3D e prototipagem em robótica.
+- **Visualização 3D de interiores e ambientes:** objetos, personagens e ambientes realistas, renderização e animação de câmera pelo espaço.
 - **Hardware e IoT:** eletrônica, auto e aeromodelismo, integração hardware/software e circuitos eletrônicos.
 
 ### 📜 Certificações e cursos
