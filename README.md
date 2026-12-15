@@ -34,7 +34,7 @@ I work end to end: from business rules to code, from database to server, from ne
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Networking** | Design & deployment · Routing · Firewalls · VPN · Structured cabling |
 | **Geo** | MapLibre GL · PMTiles · OpenStreetMap · GIS |
-| **3D** | Autodesk Inventor · SolidWorks · Fusion 360 · AutoCAD · Cinema 4D · Blender · 3ds Max · Maya · Mechanism simulation · 3D printing (modeling) |
+| **3D** | AutoCAD · Autodesk Inventor · SolidWorks · Fusion 360 · Cinema 4D · Blender · 3ds Max · Maya · Mechanism simulation · 3D printing (modeling) |
 
 ---
 

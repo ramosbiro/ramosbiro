@@ -34,7 +34,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Redes** | Projeto e implantação · Roteamento · Firewalls · VPN · Cabeamento estruturado |
 | **Geo** | MapLibre GL · PMTiles · OpenStreetMap · Geoprocessamento |
-| **3D** | Autodesk Inventor · SolidWorks · Fusion 360 · AutoCAD · Cinema 4D · Blender · 3ds Max · Maya · Simulação de mecanismos · Modelagem para impressão 3D |
+| **3D** | AutoCAD · Autodesk Inventor · SolidWorks · Fusion 360 · Cinema 4D · Blender · 3ds Max · Maya · Simulação de mecanismos · Modelagem para impressão 3D |
 
 ---
 
