@@ -47,6 +47,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 - **Eleições 2026 (2º turno).** Módulo de acompanhamento das missões que substituiu as planilhas em todo o Estado: fluxo hierárquico por nível de comando, regras por data e etapa, histórico auditável e painel em tempo real. Entregue em dias, na véspera da operação.
 - **Portal institucional e de serviços da intranet (projeto interno).** CMS próprio com páginas editáveis, versionamento, auditoria e lixeira com restauração; mapa operacional com camadas de dados oficiais; integração com bases públicas de segurança; backups automáticos e monitoramento com alertas.
 - **Infraestrutura, redes e segurança.** Projeto e execução física e lógica de redes de alta disponibilidade; servidores Linux e Windows, Active Directory e pastas de rede; cibersegurança defensiva: hardening, monitoramento e mitigação de vulnerabilidades.
+- **Reconhecimento (nov. 2026).** Homenagem da Comandante-Geral da PMESP, com certificado, por relevantes serviços prestados à Instituição.
 
 ---
 

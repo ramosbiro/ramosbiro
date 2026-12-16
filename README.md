@@ -47,6 +47,7 @@ I work end to end: from business rules to code, from database to server, from ne
 - **2026 Elections (runoff).** Mission-tracking module that replaced spreadsheets statewide: hierarchical workflow by command level, date and stage rules, auditable history and a real-time dashboard. Delivered in days, on the eve of the operation.
 - **Institutional and services intranet portal (internal project).** Custom CMS with editable pages, versioning, auditing and a restorable recycle bin; operational map with official data layers; integration with public safety datasets; automated backups and alert monitoring.
 - **Infrastructure, networking and security.** Physical and logical design and deployment of high-availability networks; Linux and Windows servers, Active Directory and file shares; defensive cybersecurity: hardening, monitoring and vulnerability mitigation.
+- **Recognition (Nov 2026).** Certificate of honor from the Commander-General of PMESP for relevant services rendered to the institution.
 
 ---
 
