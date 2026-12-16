@@ -19,7 +19,7 @@ Laravel · Vue · Inertia · DevOps · Mission-critical systems
 
 Software development and infrastructure specialist with 20+ years in technology — 14 of them at the São Paulo State Military Police (PMESP) as a full stack developer of internal mission-critical systems that support the administrative and operational management of policing across the State.
 
-I work end to end: from business rules to code, from database to server, from network to deploy — as in the 2026 Elections, when I delivered in days the module that replaced the mission-tracking spreadsheets statewide.
+I work end to end: from business rules to code, from database to server, from network to deploy — as in the 2026 Elections system, from the first round to the runoff, with mission tracking built in days.
 
 ---
 
@@ -45,10 +45,10 @@ I work end to end: from business rules to code, from database to server, from ne
 *Senior Full Stack Developer · Network & Infrastructure Specialist* — **Nov 2012 – present**
 
 - **Modular government management platform (internal project).** Public-sector ERP with 120+ modules and 200+ screens, with access control by role, unit and hierarchy. Administrative: personnel, duty rosters, vacation planning, call plans, document protocol, scheduling and official bulletins. Operational: planning, operations and major events (Elections, Summer Operation), results, force maps and BI dashboards. *Stack: Laravel 13, PHP 8.5, Inertia, Vue 3, MariaDB, Redis, Docker and CI/CD with GitHub Actions.*
-- **2026 Elections (both rounds).** Complete system for the operation in both rounds: polling places, personnel sign-up and duty rosters, management dashboards and a comparison between rounds. It includes real-time mission tracking, delivered in days, which replaced spreadsheets statewide, with a workflow by command level and an auditable history.
+- **2026 Elections (first round and runoff).** Complete system for the operation: polling places, personnel enrollment and duty rosters, management dashboards and a comparison between rounds. For the missions, real-time tracking built in days to replace spreadsheets, with a workflow by command level, date and stage rules and an auditable history.
 - **Institutional and services intranet portal (internal project).** Custom CMS with editable pages, versioning, auditing and a restorable recycle bin; operational map with official data layers; integration with public safety datasets; automated backups and alert monitoring.
 - **Infrastructure, networking and security.** Physical and logical design and deployment of high-availability networks; Linux and Windows servers, Active Directory and file shares; defensive cybersecurity: hardening, monitoring and vulnerability mitigation.
-- **Awards.** Personal Merit Award (Láurea de Mérito Pessoal), 1st Degree, its highest level, and certificate of honor from the Commander-General of PMESP for relevant services (both Nov 2026).
+- **Awards.** Personal Merit Award (Láurea de Mérito Pessoal), 1st Degree, its highest level, and certificate of honor from the Commander-General of PMESP for distinguished service (both Nov 2026).
 
 ---
 
@@ -84,7 +84,7 @@ I work end to end: from business rules to code, from database to server, from ne
 - **Technology Instructor — Eurodata** (Jan 2008 – Apr 2013). Basic, advanced and technical courses: hardware, software and operating systems, networking, programming logic, web projects and databases, 3D modeling and animation; virtual prototyping and mechanism simulation in Autodesk Inventor (command-driven motion, collision and load analysis), the mechanical design basis of robotics.
 - **Approved in public examination for Mathematics Teacher — São Paulo State Department of Education.** Competitive exam and credentials review, middle and high school (homologated Jul 2024).
 
-### 🌟 Technical differentiators
+### 🌟 Technical strengths
 
 - **Network designer:** complex topologies and full deployment, from hardware to protocol.
 - **Linux specialist:** 20+ distributions (NixOS, Gentoo, Arch, Debian, RHEL), hardening and kernel tuning.

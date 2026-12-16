@@ -19,7 +19,7 @@ Laravel · Vue · Inertia · DevOps · Sistemas de missão crítica
 
 Especialista em desenvolvimento de software e infraestrutura com mais de 20 anos em tecnologia — 14 deles na Polícia Militar do Estado de São Paulo, como desenvolvedor full stack de sistemas internos de missão crítica que sustentam a gestão administrativa e operacional do policiamento em todo o Estado.
 
-Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao servidor, da rede ao deploy — como nas Eleições 2026, quando entreguei em dias o módulo que substituiu as planilhas de controle das missões em todo o Estado.
+Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao servidor, da rede ao deploy — como no sistema das Eleições 2026, do 1º ao 2º turno, com o acompanhamento das missões feito em dias.
 
 ---
 
@@ -45,7 +45,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 *Desenvolvedor Full Stack Sênior · Especialista em Infraestrutura e Redes* — **nov. 2012 – atual**
 
 - **Plataforma governamental modular de gestão (projeto interno).** ERP de gestão pública com mais de 120 módulos e mais de 200 telas, com controle de acesso por perfil, unidade e hierarquia. Administrativo: pessoal, escalas de serviço, férias, plano de chamada, protocolo, agenda e publicações oficiais. Operacional: planejamento, operações e grandes eventos (Eleições, Operação Verão), resultados, mapas de efetivo e painéis de BI. *Stack: Laravel 13, PHP 8.5, Inertia, Vue 3, MariaDB, Redis, Docker e CI/CD com GitHub Actions.*
-- **Eleições 2026 (1º e 2º turno).** Sistema completo da operação nos dois turnos: locais de votação, inscrição e escala do efetivo, painéis gerenciais e comparativo entre turnos. Inclui o acompanhamento das missões em tempo real, entregue em dias, que substituiu as planilhas em todo o Estado, com fluxo por nível de comando e histórico auditável.
+- **Eleições 2026 (1º e 2º turno).** Sistema completo da operação: locais de votação, inscrição e escala do efetivo, painéis gerenciais e comparativo entre os turnos. Para as missões, acompanhamento em tempo real feito em dias para substituir as planilhas, com fluxo por nível de comando, regras por data e etapa e histórico auditável.
 - **Portal institucional e de serviços da intranet (projeto interno).** CMS próprio com páginas editáveis, versionamento, auditoria e lixeira com restauração; mapa operacional com camadas de dados oficiais; integração com bases públicas de segurança; backups automáticos e monitoramento com alertas.
 - **Infraestrutura, redes e segurança.** Projeto e execução física e lógica de redes de alta disponibilidade; servidores Linux e Windows, Active Directory e pastas de rede; cibersegurança defensiva: hardening, monitoramento e mitigação de vulnerabilidades.
 - **Reconhecimentos.** Láurea de Mérito Pessoal em 1º Grau, o mais alto da honraria, e homenagem da Comandante-Geral da PMESP por relevantes serviços prestados à Instituição (ambas em nov. 2026).
