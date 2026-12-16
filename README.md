@@ -5,7 +5,7 @@ Read in [Portuguese 🇧🇷](./README.pt-br.md)
 **Senior Full Stack Developer · Network & Infrastructure Specialist**
 Laravel · Vue · Inertia · DevOps · Mission-critical systems
 
-📍 Mogi das Cruzes, SP — Brazil &nbsp;|&nbsp; ✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp;|&nbsp; 📞 [+55 11 94730-6322](https://wa.me/5511947306322) &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro)
+📍 Mogi das Cruzes, SP — Brazil &nbsp;|&nbsp; ✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp;|&nbsp; 📞 [+55 11 94730-6322](https://wa.me/5511947306322) &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro) &nbsp;|&nbsp; 🗂️ [Portfolio](https://ramosbiro.github.io/)
 
 📄 Resume (PDF): [English](./Resume-Leandro-Ramos-FullStack-2026-EN-US.pdf) · [Português](./Curriculo-Leandro-Ramos-FullStack-2026-PT-BR.pdf)
 
@@ -33,6 +33,7 @@ I work end to end: from business rules to code, from database to server, from ne
 | **Data** | SQL · MySQL · MariaDB · PostgreSQL · SQL Server · Modeling & tuning |
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Networking** | Design & deployment · Routing · Firewalls · VPN · Structured cabling |
+| **Linux** | Servers · GTK · Wayland and X11 · D-Bus · udev and polkit · .deb and .rpm packaging |
 | **Geo** | MapLibre GL · PMTiles · OpenStreetMap · GIS |
 | **3D** | AutoCAD · Autodesk Inventor · SolidWorks · Fusion 360 · Cinema 4D · Blender · 3ds Max · Maya · Mechanism simulation · 3D printing (modeling) |
 
@@ -53,13 +54,20 @@ I work end to end: from business rules to code, from database to server, from ne
 
 ### 🧩 Projects
 
-- **[Vrumbi](https://github.com/ramosbiro/vrumbi) — GPS that works offline** *(personal project · Oct 2026 – present)*. Android and Wear OS app with offline maps for 217 countries, on-device routing, 3D navigation with voice and lane guidance, truck mode, weather from the average of 6 models, OBD2 and on-device AI. 18 languages and 280+ published releases. **Built in** JavaScript with Capacitor, native Java and Kotlin, MapLibre GL, BRouter and Cloudflare. [🌐 Site](https://ramosbiro.github.io/vrumbi/)
-- **[Vrumbi Clima](https://ramosbiro.github.io/vrumbi-clima/) — weather forecast** *(personal project · Dec 2026 – present, in preparation)*. Weather-only app: 6 models, rain radar, official warnings and widgets. **Vrumbi base:** JavaScript, Capacitor and Java.
-- **[Vrumbi Treino](https://ramosbiro.github.io/vrumbi-treino/) — workouts and health** *(personal project · Dec 2026 – present, in preparation)*. Workout-only app: route, goals, running plan and watch. **Vrumbi base**, with Kotlin, Wear OS and Health Connect.
-- **[Wakedrim](https://github.com/ramosbiro/wakedrim) — alarm clock for Android** *(personal project · Dec 2026 – present, beta)*. Alarm clock with alarm groups, widgets, weather on the alarm screen, Google account backup and a Wear OS watch app. Rings even after a restart. 52 languages. **Built in** Kotlin Multiplatform and Compose. [⬇️ Download](https://github.com/ramosbiro/wakedrim/releases/latest) [🌐 Site](https://ramosbiro.github.io/wakedrim/)
-- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — hardware control for Linux** *(personal open-source project · Dec 2026 – present, in development)*. Open-source control center at an early stage: a hardware dashboard for any PC and per-brand control (performance, fans, power, GPU and lighting), starting with ASUS. **Designed on** sysfs, hwmon and D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
-- **[Urnapad](https://ramosbiro.github.io/urnapad/) — voting notebook for the whole world** *(personal project · Oct 2026 – present, beta)*. Android app that detects the user's country and loads its elections: 79 countries and 73 languages, with links to each electoral authority. Works offline, creates PDFs and collects no data. **Built in** JavaScript with Capacitor. [⬇️ Download](https://github.com/ramosbiro/urnapad/releases/latest) [🌐 Site](https://ramosbiro.github.io/urnapad/)
-- **[lab-dev](https://github.com/ramosbiro/lab-dev)** *(personal project)*. Immutable infrastructure lab with WSL2, Docker and DevOps practices.
+**All of them with pictures at [ramosbiro.github.io](https://ramosbiro.github.io/)**
+
+#### Linux, open source
+
+- **[TuxKeys](https://github.com/ramosbiro/tuxkeys) — full on-screen keyboard.** About 600 layouts, offline word suggestions in 40 languages, emoji, clipboard history, split and game modes. Interface in 81 languages; .deb and .rpm packages tested on 8 systems. **Built in** Python, GTK 3, Cairo, Wayland, XKB, uinput and D-Bus. [🌐 Try it in the browser](https://ramosbiro.github.io/tuxkeys/) · [⬇️ Download](https://github.com/ramosbiro/tuxkeys/releases/latest)
+- **[TuxGrip](https://github.com/ramosbiro/tuxgrip) — controllers of gaming handhelds** *(beta)*. Live test on a drawing of the device, lights, vibration, gyroscope and calibration, starting with the Legion Go. **Built in** Python, hidraw, sysfs, polkit, JavaScript and SVG. [🌐 Try it in the browser](https://ramosbiro.github.io/tuxgrip/) · [⬇️ Download](https://github.com/ramosbiro/tuxgrip/releases/latest)
+- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — hardware control** *(in development)*. Control center for any PC, with one module per brand, starting with ASUS. **Designed on** sysfs, hwmon and D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
+
+#### Android and Wear OS
+
+- **[Vrumbi](https://github.com/ramosbiro/vrumbi) — GPS that works offline.** Offline maps for 217 countries, on-device routing, 3D navigation with voice and lane guidance, truck mode, weather from 6 models, OBD2 and on-device AI. 18 languages and 280+ published releases. **Built in** JavaScript with Capacitor, Java, Kotlin, MapLibre GL, BRouter and Cloudflare. [🌐 Site](https://ramosbiro.github.io/vrumbi/)
+- **[Wakedrim](https://github.com/ramosbiro/wakedrim) — alarm clock** *(beta)*. Alarm groups, widgets, weather on the alarm screen, Google account backup and a watch app; rings even after a restart. 52 languages. **Built in** Kotlin Multiplatform and Compose. [🌐 Site](https://ramosbiro.github.io/wakedrim/) · [⬇️ Download](https://github.com/ramosbiro/wakedrim/releases/latest)
+- **[Urnapad](https://github.com/ramosbiro/urnapad) — voting notebook for the whole world** *(beta)*. Recognizes the country of the user: 79 countries, 73 languages and 6 ways of voting, offline and with no data collection. **Built in** JavaScript with Capacitor. [🌐 Site](https://ramosbiro.github.io/urnapad/) · [⬇️ Download](https://github.com/ramosbiro/urnapad/releases/latest)
+- **[Vrumbi Clima](https://ramosbiro.github.io/vrumbi-clima/)** and **[Vrumbi Treino](https://ramosbiro.github.io/vrumbi-treino/)** *(in preparation)*. Weather from six models; GPS workouts with a running plan. **Built in** JavaScript, Capacitor, Java, Kotlin, Wear OS and Health Connect.
 
 ---
 

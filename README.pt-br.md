@@ -5,7 +5,7 @@ Leia em [Inglês 🇺🇸](./README.md)
 **Desenvolvedor Full Stack Sênior · Especialista em Infraestrutura e Redes**
 Laravel · Vue · Inertia · DevOps · Sistemas de missão crítica
 
-📍 Mogi das Cruzes, SP — Brasil &nbsp;|&nbsp; ✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp;|&nbsp; 📞 [+55 11 94730-6322](https://wa.me/5511947306322) &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro)
+📍 Mogi das Cruzes, SP — Brasil &nbsp;|&nbsp; ✉️ [ramosbiro@gmail.com](mailto:ramosbiro@gmail.com) &nbsp;|&nbsp; 📞 [+55 11 94730-6322](https://wa.me/5511947306322) &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/ramosbiro) &nbsp;|&nbsp; 🗂️ [Portfólio](https://ramosbiro.github.io/?lang=pt)
 
 📄 Currículo em PDF: [Português](./Curriculo-Leandro-Ramos-FullStack-2026-PT-BR.pdf) · [English](./Resume-Leandro-Ramos-FullStack-2026-EN-US.pdf)
 
@@ -33,6 +33,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 | **Dados** | SQL · MySQL · MariaDB · PostgreSQL · SQL Server · Modelagem e otimização |
 | **DevOps** | Docker · GitHub Actions (CI/CD) · Nginx · Apache · Linux · Windows Server · Active Directory/GPO · Cloudflare Workers |
 | **Redes** | Projeto e implantação · Roteamento · Firewalls · VPN · Cabeamento estruturado |
+| **Linux** | Servidores · GTK · Wayland e X11 · D-Bus · udev e polkit · Empacotamento .deb e .rpm |
 | **Geo** | MapLibre GL · PMTiles · OpenStreetMap · Geoprocessamento |
 | **3D** | AutoCAD · Autodesk Inventor · SolidWorks · Fusion 360 · Cinema 4D · Blender · 3ds Max · Maya · Simulação de mecanismos · Modelagem para impressão 3D |
 
@@ -53,13 +54,20 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 
 ### 🧩 Projetos
 
-- **[Vrumbi](https://github.com/ramosbiro/vrumbi) — GPS que funciona sem internet** *(projeto pessoal · out. 2026 – atual)*. App Android e Wear OS com mapas offline de 217 países, rotas calculadas no próprio aparelho, navegação 3D com voz e faixas, modo caminhão, clima pela média de 6 modelos, OBD2 e IA no aparelho. 18 idiomas e mais de 280 versões publicadas. **Feito em** JavaScript com Capacitor, Java e Kotlin nativos, MapLibre GL, BRouter e Cloudflare. [🌐 Site](https://ramosbiro.github.io/vrumbi/)
-- **[Vrumbi Clima](https://ramosbiro.github.io/vrumbi-clima/) — previsão do tempo** *(projeto pessoal · dez. 2026 – atual, em preparação)*. App só de clima: 6 modelos, radar, avisos oficiais e widgets. **Base do Vrumbi:** JavaScript, Capacitor e Java.
-- **[Vrumbi Treino](https://ramosbiro.github.io/vrumbi-treino/) — treinos e saúde** *(projeto pessoal · dez. 2026 – atual, em preparação)*. App só de treino: trajeto, metas, plano de corrida e relógio. **Base do Vrumbi**, com Kotlin, Wear OS e Health Connect.
-- **[Wakedrim](https://github.com/ramosbiro/wakedrim) — despertador para Android** *(projeto pessoal · dez. 2026 – atual, beta)*. Despertador com grupos de alarmes, widgets, previsão do tempo na tela, backup na conta Google e app para relógio Wear OS. Toca mesmo após reiniciar. 52 idiomas. **Feito em** Kotlin Multiplatform e Compose. [⬇️ Baixar](https://github.com/ramosbiro/wakedrim/releases/latest) [🌐 Site](https://ramosbiro.github.io/wakedrim/)
-- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — controle de hardware para Linux** *(projeto pessoal open source · dez. 2026 – atual, em desenvolvimento)*. Central open source em fase inicial: painel do hardware de qualquer PC e controle por marca (desempenho, ventoinhas, energia, GPU e iluminação), começando por ASUS. **Projetado sobre** sysfs, hwmon e D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
-- **[Urnapad](https://ramosbiro.github.io/urnapad/) — caderno para votar, no mundo inteiro** *(projeto pessoal · out. 2026 – atual, beta)*. App Android que reconhece o país do usuário e já traz as votações de lá: 79 países e 73 idiomas, com link para a autoridade eleitoral. Funciona offline, gera PDF e não coleta dados. **Feito em** JavaScript com Capacitor. [⬇️ Baixar](https://github.com/ramosbiro/urnapad/releases/latest) [🌐 Site](https://ramosbiro.github.io/urnapad/)
-- **[lab-dev](https://github.com/ramosbiro/lab-dev)** *(projeto pessoal)*. Laboratório de infraestrutura imutável com WSL2, Docker e práticas de DevOps.
+**Todos com imagens em [ramosbiro.github.io](https://ramosbiro.github.io/?lang=pt)**
+
+#### Linux, código aberto
+
+- **[TuxKeys](https://github.com/ramosbiro/tuxkeys) — teclado completo na tela.** Cerca de 600 layouts, sugestão de palavras offline em 40 idiomas, emojis, área de transferência, modo dividido e modo jogo. Interface em 81 idiomas; pacotes .deb e .rpm testados em 8 sistemas. **Feito em** Python, GTK 3, Cairo, Wayland, XKB, uinput e D-Bus. [🌐 Experimente no navegador](https://ramosbiro.github.io/tuxkeys/?lang=pt) · [⬇️ Baixar](https://github.com/ramosbiro/tuxkeys/releases/latest)
+- **[TuxGrip](https://github.com/ramosbiro/tuxgrip) — controles de portáteis de jogos** *(beta)*. Teste ao vivo no desenho do aparelho, luzes, vibração, giroscópio e calibração, começando pelo Legion Go. **Feito em** Python, hidraw, sysfs, polkit, JavaScript e SVG. [🌐 Experimente no navegador](https://ramosbiro.github.io/tuxgrip/?lang=pt) · [⬇️ Baixar](https://github.com/ramosbiro/tuxgrip/releases/latest)
+- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — controle de hardware** *(em desenvolvimento)*. Central para qualquer PC, com um módulo por marca, começando por ASUS. **Projetado sobre** sysfs, hwmon e D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
+
+#### Android e Wear OS
+
+- **[Vrumbi](https://github.com/ramosbiro/vrumbi) — GPS que funciona sem internet.** Mapas offline de 217 países, rotas calculadas no aparelho, navegação 3D com voz e faixas, modo caminhão, clima por 6 modelos, OBD2 e IA no aparelho. 18 idiomas e mais de 280 versões publicadas. **Feito em** JavaScript com Capacitor, Java, Kotlin, MapLibre GL, BRouter e Cloudflare. [🌐 Site](https://ramosbiro.github.io/vrumbi/)
+- **[Wakedrim](https://github.com/ramosbiro/wakedrim) — despertador** *(beta)*. Grupos de alarmes, widgets, previsão do tempo na tela, backup na conta Google e aplicativo para relógio; toca mesmo após reiniciar. 52 idiomas. **Feito em** Kotlin Multiplatform e Compose. [🌐 Site](https://ramosbiro.github.io/wakedrim/) · [⬇️ Baixar](https://github.com/ramosbiro/wakedrim/releases/latest)
+- **[Urnapad](https://github.com/ramosbiro/urnapad) — anotações para votar, no mundo todo** *(beta)*. Reconhece o país do usuário: 79 países, 73 idiomas e 6 formas de votar, offline e sem coletar dados. **Feito em** JavaScript com Capacitor. [🌐 Site](https://ramosbiro.github.io/urnapad/) · [⬇️ Baixar](https://github.com/ramosbiro/urnapad/releases/latest)
+- **[Vrumbi Clima](https://ramosbiro.github.io/vrumbi-clima/)** e **[Vrumbi Treino](https://ramosbiro.github.io/vrumbi-treino/)** *(em preparação)*. Previsão do tempo com seis modelos; treinos com GPS e plano de corrida. **Feitos em** JavaScript, Capacitor, Java, Kotlin, Wear OS e Health Connect.
 
 ---
 
