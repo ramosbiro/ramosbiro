@@ -86,7 +86,10 @@ I work end to end: from business rules to code, from database to server, from ne
 
 ### 📜 Certifications and courses
 
-Power BI Complete, WordPress, Elementor and Entrepreneurship and Business Administration (Udemy) · SP Sem Papel — paperless government (Prodesp) · Administration (Microlins) · Fire Brigade (PMESP)
+- **Udemy:** Angular 9 Essentials · Git and GitHub for Beginners with Real Projects · Network Administration – Linux 101 · Introduction to the Linux Operating System · The History of Linux · Complete Power BI · Entrepreneurship and Small Business Administration · WordPress · Elementor
+- **Prodesp:** SP Sem Papel (paperless government)
+- **Microlins:** Administration
+- **PMESP:** Fire Brigade
 
 ### 🌐 Languages
 

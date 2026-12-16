@@ -86,7 +86,10 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 
 ### 📜 Certificações e cursos
 
-Power BI Completo, WordPress, Elementor e Empreendedorismo e Administração Empresarial (Udemy) · SP Sem Papel (Prodesp) · Administração (Microlins) · Brigadista de Incêndio (PMESP)
+- **Udemy:** Angular 9 Essencial · Git e GitHub para Iniciantes com Projetos Reais · Administração de Redes – Linux 101 · Introdução ao Sistema Operacional Linux · A História do Linux · Power BI Completo · Empreendedorismo e Administração de Pequenos Negócios · WordPress · Elementor
+- **Prodesp:** SP Sem Papel
+- **Microlins:** Administração
+- **PMESP:** Brigadista de Incêndio
 
 ### 🌐 Idiomas
 
