@@ -98,6 +98,7 @@ I work end to end: from business rules to code, from database to server, from ne
 - **PMESP:** Artificial Intelligence Applied to Public Safety (COPOM, Aug 2026) · Fire Brigade
 - **Udemy:** Angular 9 Essentials · Python 3 · Git and GitHub for Beginners with Real Projects · Network Administration – Linux 101 · Introduction to the Linux Operating System · The History of Linux · Complete Power BI · Entrepreneurship and Small Business Administration · WordPress · Elementor
 - **Prodesp:** SP Sem Papel (paperless government)
+- **Dasol:** Welding and soldering, 4-month in-company course (stick, oxy-acetylene, silver brazing and electronic circuits)
 - **Microlins:** Administration
 
 ### 🌐 Languages

@@ -98,6 +98,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 - **PMESP:** Inteligência Artificial Aplicada à Segurança Pública (COPOM, ago. 2026) · Brigadista de Incêndio
 - **Udemy:** Angular 9 Essencial · Python 3 · Git e GitHub para Iniciantes com Projetos Reais · Administração de Redes – Linux 101 · Introdução ao Sistema Operacional Linux · A História do Linux · Power BI Completo · Empreendedorismo e Administração de Pequenos Negócios · WordPress · Elementor
 - **Prodesp:** SP Sem Papel
+- **Dasol:** Soldagem, 4 meses de curso na empresa (eletrodo, oxiacetilênica, prata e circuitos eletrônicos)
 - **Microlins:** Administração
 
 ### 🌐 Idiomas
