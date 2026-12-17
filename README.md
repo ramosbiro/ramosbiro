@@ -60,7 +60,7 @@ I work end to end: from business rules to code, from database to server, from ne
 
 - **[TuxKeys](https://github.com/ramosbiro/tuxkeys) — full on-screen keyboard.** About 600 layouts, offline word suggestions in 40 languages, a touchpad with gestures, offline voice typing, login autofill from the system keyring, and an on-screen gamepad that games see as a real controller. Interface in 81 languages; .deb and .rpm packages. **Built in** Python, GTK 3, Cairo, Wayland, XKB, uinput, libinput, Vosk and D-Bus. [🌐 Try it in the browser](https://ramosbiro.github.io/tuxkeys/) · [⬇️ Download](https://github.com/ramosbiro/tuxkeys/releases/latest)
 - **[TuxGrip](https://github.com/ramosbiro/tuxgrip) — controllers of gaming handhelds** *(beta)*. Live test on a drawing of the device, lights, vibration, gyroscope and calibration, starting with the Legion Go. **Built in** Python, hidraw, sysfs, polkit, JavaScript and SVG. [🌐 Try it in the browser](https://ramosbiro.github.io/tuxgrip/) · [⬇️ Download](https://github.com/ramosbiro/tuxgrip/releases/latest)
-- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — hardware control** *(in development)*. Control center for any PC, with one module per brand, starting with ASUS. **Designed on** sysfs, hwmon and D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
+- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — see inside your computer, live.** A 3D hologram of the real parts of any Linux PC, in the color of their temperature, with processes and power controls, in a package under half a megabyte. **Built in** Python, GTK, WebKit, WebGL (three.js, GLSL), sysfs, hwmon, NVML and D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
 
 #### Android and Wear OS
 

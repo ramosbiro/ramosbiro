@@ -60,7 +60,7 @@ Atuo de ponta a ponta: da regra de negócio ao código, do banco de dados ao ser
 
 - **[TuxKeys](https://github.com/ramosbiro/tuxkeys) — teclado completo na tela.** Cerca de 600 layouts, sugestão de palavras offline em 40 idiomas, touchpad com gestos, ditado por voz offline, preenchimento de logins pelo cofre do sistema e um joystick na tela que os jogos reconhecem como controle de verdade. Interface em 81 idiomas; pacotes .deb e .rpm. **Feito em** Python, GTK 3, Cairo, Wayland, XKB, uinput, libinput, Vosk e D-Bus. [🌐 Experimente no navegador](https://ramosbiro.github.io/tuxkeys/?lang=pt) · [⬇️ Baixar](https://github.com/ramosbiro/tuxkeys/releases/latest)
 - **[TuxGrip](https://github.com/ramosbiro/tuxgrip) — controles de portáteis de jogos** *(beta)*. Teste ao vivo no desenho do aparelho, luzes, vibração, giroscópio e calibração, começando pelo Legion Go. **Feito em** Python, hidraw, sysfs, polkit, JavaScript e SVG. [🌐 Experimente no navegador](https://ramosbiro.github.io/tuxgrip/?lang=pt) · [⬇️ Baixar](https://github.com/ramosbiro/tuxgrip/releases/latest)
-- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — controle de hardware** *(em desenvolvimento)*. Central para qualquer PC, com um módulo por marca, começando por ASUS. **Projetado sobre** sysfs, hwmon e D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
+- **[TuxVolt](https://github.com/ramosbiro/tuxvolt) — o seu computador por dentro, ao vivo.** Um holograma 3D das peças reais de qualquer PC com Linux, na cor da temperatura, com processos e controles de energia, num pacote de menos de meio megabyte. **Feito em** Python, GTK, WebKit, WebGL (three.js, GLSL), sysfs, hwmon, NVML e D-Bus. [🌐 Site](https://ramosbiro.github.io/tuxvolt/)
 
 #### Android e Wear OS
 
