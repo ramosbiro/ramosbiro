@@ -19,7 +19,7 @@ Laravel · Vue · Inertia · DevOps · Mission-critical systems
 
 Software development and infrastructure specialist with 20+ years in technology — 14 of them at the São Paulo State Military Police (PMESP) as a full stack developer of internal mission-critical systems that support the administrative and operational management of policing across the State.
 
-I work end to end: from business rules to code, from database to server, from network to deploy.
+End-to-end work: from business rules to code, from database to server, from network to deploy.
 
 ---
 
